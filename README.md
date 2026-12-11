@@ -1,1 +1,1 @@
-# pelican-paradis
+# pelican-paradise
